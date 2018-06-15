@@ -18,7 +18,7 @@ Creates a new local repository with the specified name
 Downloads a project and its entire version history
 
 ## Make Changes
-### Review edits and craf a commit transaction
+### Review edits and craft a commit transaction
 `$ git status`
 Lists all new or modified files to be commited
 
