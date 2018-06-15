@@ -35,10 +35,30 @@ A blank Git Bash terminal will be displayed
   - `git add readme.md` could be used if there are multiple files and only the readme.md needs to be pushed
 - Option: check the status of the files in the staging area `git status`
 - Initialize the first commit `git commit -m "enter text"`
-
+![Git Bash up to git remote](https://github.com/WorthingtonSteel/How-to-initialize-git-repository/blob/readme-updates/pictures/git%20bash%20up%20to%20git%20remote.PNG)
+- Add snapshots ready for versioning `git remote add origin https://github.com/WorthingtonSteel/REPOSITORY_NAME.git`
+- Push or upload the commit to GitHub the master branch `git push -u origin master`
 
 If normal commit procedure doesn't work. The SSH procedure may need to take place
->Go through steps on creating SSH key using [this](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [this](https://code.tutsplus.com/tutorials/quick-tip-how-to-work-with-github-and-multiple-accounts--net-22574)
-
+- Go through steps on creating SSH key using [this](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [this](https://code.tutsplus.com/tutorials/quick-tip-how-to-work-with-github-and-multiple-accounts--net-22574)
 - Remote the commit into GitHub using SSH key `git remote add origin git@github-USERNAME:WorthingtonSteel/REPOSITORY_NAME.git`
 - Push the commit to the master branch on GitHub `git push -u origin master`
+
+All the commands at once using HTTPS
+```
+touch readme.md
+git init
+git add readme.md
+git commit -m "first commit"
+git remote add origin https://github.com/WorthingtonSteel/usinghttps.git
+git push -u origin master
+```
+All the commands at once using SSH - **must be on Open WiFi. Port 22 is blockED on LAN**
+```
+touch readme.md
+git init
+git add readme.md
+git commit -m "first commit"
+git remote add origin git@github-USERNAME:WorthingtonSteel/REPOSITORY_NAME.git
+git push -u origin master
+```
